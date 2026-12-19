@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">UniBeacon</string>
+    <string name="faculty_presence">Faculty Presence</string>
+    <string name="search_professor_course_or_hall">Search professor, course or hall</string>
+</resources>
